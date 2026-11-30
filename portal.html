@@ -2,12 +2,12 @@
 <html>
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline' https://cdnjs.cloudflare.com; connect-src https://ipdzulglpcmvppbimobt.supabase.co; frame-src about: data: blob:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline' https://cdnjs.cloudflare.com; connect-src https://jxgedotvnsdncfdscyzz.supabase.co; frame-src about: data: blob:; base-uri 'none'; form-action 'none'">
 <meta name="robots" content="noindex,nofollow">
 <script>
 /* The management system talks to the Supabase backend: google.script.run.X(...) becomes one POST to the "api" function. */
 (function(){
-  var API='https://ipdzulglpcmvppbimobt.supabase.co/functions/v1/api';
+  var API='https://jxgedotvnsdncfdscyzz.supabase.co/functions/v1/api';
   function mk(ok,fail){return new Proxy({},{get:function(_,p){
     if(p==='withSuccessHandler')return function(f){return mk(f,fail)};
     if(p==='withFailureHandler')return function(f){return mk(ok,f)};
@@ -130,6 +130,43 @@ input[type=color]{padding:2px;height:38px}
 @media(max-width:860px){aside{transform:translateX(-100%)}body.open aside{transform:none}.wrap,.sos{margin-left:0}
  body.collapsed aside{transform:translateX(-100%)}.g2,.g3,.g4{grid-template-columns:1fr}.lcard{flex-direction:column}main{padding:14px 12px 60px}.tb-top input{width:100%}.who{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<style id="fx">
+/* ===== premium look (brand colours unchanged) ===== */
+body{background:linear-gradient(180deg,#F8F4EB 0%,#F1EBDD 100%) fixed}
+header{background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 2px 14px rgba(11,45,54,.08)}
+aside{background:linear-gradient(180deg,#0B2D36 0%,#0f3a43 55%,#12454B 100%);box-shadow:4px 0 24px rgba(11,45,54,.25)}
+nav button{transition:background .25s,padding-left .25s,color .25s}nav button:hover{padding-left:26px}
+nav button.on{background:linear-gradient(90deg,rgba(217,144,42,.28),rgba(217,144,42,0))}
+.panel,.stat,.cls,details,.lcard{border-radius:14px}
+.panel{box-shadow:0 6px 22px rgba(11,45,54,.07)}
+.stat{box-shadow:0 6px 18px rgba(11,45,54,.07);transition:transform .3s ease,box-shadow .3s ease;background:linear-gradient(180deg,#fffdf8,#fbf5e8)}
+.stat:hover,.cls:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(11,45,54,.14)}
+.stat b{font-size:1.6rem;letter-spacing:.2px}
+.hero{border-radius:16px;background:radial-gradient(620px 230px at 88% -10%,rgba(217,144,42,.34),transparent 70%),linear-gradient(135deg,#0B2D36,#12454B);box-shadow:0 14px 34px rgba(11,45,54,.28)}
+.cls{transition:transform .3s ease,box-shadow .3s ease;box-shadow:0 4px 16px rgba(11,45,54,.07)}
+.btn{background:linear-gradient(135deg,#E6A53C,#C9821F);border-radius:10px;box-shadow:0 4px 14px rgba(217,144,42,.3);transition:transform .25s ease,filter .25s ease,box-shadow .25s ease}
+.btn:hover{background:linear-gradient(135deg,#EDB04B,#D2892A);transform:translateY(-1px);box-shadow:0 8px 20px rgba(217,144,42,.4)}
+.btn.alt,.btn.ghost{background:transparent;box-shadow:none}.btn.alt:hover{background:rgba(217,144,42,.12)}.btn.dark{background:var(--teal2);box-shadow:none}
+.ab{transition:transform .2s ease,filter .2s ease}.ab:hover{transform:scale(1.12);filter:brightness(1.1)}
+th{background:linear-gradient(180deg,#fbf3e0,#f6ecd2)}tbody tr,tr{transition:background .2s}tr:hover td{background:#fbf5e6}
+input,select,textarea{border-radius:8px;transition:border-color .2s,box-shadow .2s}input:focus,select:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(217,144,42,.18);outline:none}
+.tabs button{transition:color .2s,border-color .2s}
+.lcard{box-shadow:0 24px 70px rgba(0,0,0,.45)}#login{background:radial-gradient(900px 420px at 80% 110%,rgba(27,91,95,.55),transparent),linear-gradient(135deg,#0B2D36,#12454B)}
+.mh{background:linear-gradient(135deg,#0B2D36,#12454B)}.modal .in{border-radius:14px;box-shadow:0 24px 70px rgba(0,0,0,.4)}
+.sos button{box-shadow:0 6px 18px rgba(179,64,47,.45)}
+::-webkit-scrollbar{width:9px;height:9px}::-webkit-scrollbar-thumb{background:#cdbf9f;border-radius:9px}::-webkit-scrollbar-thumb:hover{background:#b9a77d}
+@media (prefers-reduced-motion:no-preference){
+@keyframes fxUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fxPop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes fxSlide{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:none}}
+#view>*{animation:fxUp .45s ease backwards}#view>:nth-child(2){animation-delay:.06s}#view>:nth-child(3){animation-delay:.12s}#view>:nth-child(4){animation-delay:.18s}#view>:nth-child(n+5){animation-delay:.24s}
+#view .grid>*{animation:fxUp .5s ease backwards}#view .grid>:nth-child(2){animation-delay:.06s}#view .grid>:nth-child(3){animation-delay:.12s}#view .grid>:nth-child(4){animation-delay:.18s}#view .grid>:nth-child(5){animation-delay:.24s}#view .grid>:nth-child(n+6){animation-delay:.3s}
+#view .cls{animation:fxUp .5s ease backwards}
+.lcard{animation:fxPop .6s ease both}.modal .in{animation:fxPop .28s ease both}#toast{animation:fxSlide .3s ease both}
+.sos button{animation:none}
+}
 </style>
 </head>
 <body class="bn">
@@ -642,5 +679,15 @@ document.addEventListener('input',e=>{if(e.target.classList&&e.target.classList.
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('auto'))e.preventDefault()});
 apply();
 if(START==='register')setTimeout(regTeacher,400);
+</script>
+
+<script id="fxjs">
+/* count-up for the big numbers on the dashboards (counts and money); the final text is always restored */
+(function(){var v=document.getElementById('view');if(!v||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+function cu(el){if(el.dataset.cu)return;el.dataset.cu=1;var t=el.textContent.trim(),m=/^(৳\s?)?([\d,০-৯]+)$/.exec(t);if(!m)return;
+ var bn=/[০-৯]/.test(t),n=+m[2].replace(/[০-৯]/g,function(c){return '০১২৩৪৫৬৭৮৯'.indexOf(c)}).replace(/,/g,'');if(!n||n>1e9)return;
+ var pre=m[1]||'',loc=bn?'bn-BD':'en-US',t0=performance.now();
+ (function f(now){var p=Math.min(1,(now-t0)/900),e=1-Math.pow(1-p,3);if(p<1){el.textContent=pre+Math.round(n*e).toLocaleString(loc);requestAnimationFrame(f)}else el.textContent=t})(t0)}
+new MutationObserver(function(){v.querySelectorAll('.stat b,.hero b').forEach(cu)}).observe(v,{childList:true,subtree:true})})();
 </script>
 </body></html>
