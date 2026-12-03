@@ -1,0 +1,5 @@
+# Supabase CLI settings for this project
+project_id = "zzzpjqbsruwqkggaztre"
+
+[functions.api]
+verify_jwt = false      # the function does its own login/session checks
